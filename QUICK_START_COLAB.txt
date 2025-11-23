@@ -1,0 +1,89 @@
+========================================
+GOOGLE COLAB - QUICK START (5 MINUTES)
+========================================
+
+Your computer doesn't have a GPU, so we'll use Google's FREE GPU in the cloud!
+
+STEP 1: Upload the Notebook (1 minute)
+---------------------------------------
+1. Open: https://colab.research.google.com/
+2. Sign in with Gmail
+3. Click: File → Upload notebook
+4. Upload this file: Hunyuan3D_Colab.ipynb
+   (it's in the same folder as this text file)
+
+STEP 2: Enable FREE GPU (30 seconds)
+------------------------------------
+⚠️ IMPORTANT: Do this before running anything!
+
+1. Click: Runtime → Change runtime type
+2. Select: T4 GPU
+3. Click: Save
+
+You should see "T4" in top-right corner
+
+STEP 3: Generate Your First 3D Model (3 minutes)
+-----------------------------------------------
+Quick test - Text to 3D:
+
+1. Click on first cell (Check GPU)
+2. Click the Play button ▶
+3. Wait for checkmark ✓
+
+4. Click next cell (Install)
+5. Click Play ▶
+6. Wait 2-3 minutes (installing)
+
+7. Click next cell (Import)
+8. Click Play ▶
+
+9. Find "Option A: Text to 3D" cell
+10. Change the text: "a red sports car"
+    → Try: "a blue vase" or anything you want!
+11. Click Play ▶
+12. Wait 1-3 minutes
+13. File downloads automatically!
+
+STEP 4: View Your 3D Model (30 seconds)
+---------------------------------------
+1. Check your Downloads folder for: text_to_3d.glb
+2. Go to: https://gltf-viewer.donmccurdy.com/
+3. Drag the .glb file onto the page
+4. Rotate with your mouse!
+
+========================================
+THAT'S IT! You just created a 3D model!
+========================================
+
+TIME BREAKDOWN (with free GPU):
+- Upload notebook: 1 min
+- Enable GPU: 30 sec
+- Installation (first time only): 2-3 min
+- Generate 3D: 1-3 min
+- View result: 30 sec
+TOTAL: ~5-8 minutes
+
+NEXT STEPS:
+-----------
+Try these in the notebook:
+- Option B: Upload your own image (geometry only)
+- Option C: Upload image with texture (best quality)
+
+Read the full guide: GOOGLE_COLAB_GUIDE.md
+
+TIPS:
+-----
+✓ Free GPU - no cost!
+✓ Each generation: 1-5 minutes
+✓ Can disconnect and reconnect anytime
+✓ Works on any computer
+
+HELP:
+-----
+If something doesn't work:
+1. Check GPU is enabled (Runtime → Change runtime type)
+2. Read error messages carefully
+3. Try running the cell again
+4. Check GOOGLE_COLAB_GUIDE.md for detailed help
+
+Happy 3D creating! 🎨🚀

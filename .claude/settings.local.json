@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd /c install.bat)",
+      "Bash(pip install:*)",
+      "Bash(git clone:*)",
+      "Bash(timeout:*)",
+      "Bash(nul)",
+      "Bash(python:*)",
+      "Bash(pip uninstall:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)",
+      "Bash(rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
